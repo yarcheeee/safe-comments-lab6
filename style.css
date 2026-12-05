@@ -1,0 +1,31 @@
+:root { font: 16px/1.5 "Helvetica Neue", Arial, sans-serif; color: #242d37; background: #f5f4ee; }
+* { box-sizing: border-box; }
+body, h1, h2, p, ol { margin: 0; }
+main { max-width: 1100px; margin: auto; padding: 48px clamp(18px, 4vw, 52px); }
+header { border-block: 4px solid #293a4c; border-bottom-width: 1px; padding: 24px 0 29px; }
+h1 { font: 500 clamp(38px, 5vw, 66px)/1.08 Georgia, serif; letter-spacing: -.045em; }
+.board { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(24px, 5vw, 60px); margin-top: 30px; }
+h2 { font: 500 28px/1.25 Georgia, serif; }
+form { display: grid; margin-top: 18px; }
+label { font-weight: 650; }
+small, #empty, .number { color: #586370; }
+small { margin: 2px 0 6px; }
+input, textarea, button { font: inherit; }
+input, textarea { width: 100%; padding: 9px 12px; background: #fffefa; color: inherit; border: 1px solid #9da6a6; border-radius: 4px; }
+textarea { resize: vertical; }
+.error { color: #92302e; font-size: .9rem; margin-top: 4px; }
+[aria-invalid="true"] { border-color: #92302e; }
+label:not(:first-child), button[type="submit"] { margin-top: 18px; }
+button { cursor: pointer; }
+button[type="submit"] { justify-self: start; padding: 9px 22px; background: #283f55; border: 0; color: white; border-radius: 4px; }
+:focus-visible { outline: 3px solid #216699; outline-offset: 3px; }
+.feed-heading, .byline { display: flex; align-items: baseline; gap: 12px; }
+.feed-heading { justify-content: space-between; border-bottom: 1px solid #adb4b5; padding-bottom: 12px; }
+output { font-variant-numeric: tabular-nums; font-weight: bold; }
+#empty { padding: 20px 0; }
+ol { list-style: none; padding: 0; }
+li { padding: 16px 0; border-bottom: 1px solid #cdd0ca; overflow-wrap: anywhere; }
+.number { font-size: .82rem; flex-shrink: 0; }
+.message { white-space: pre-wrap; margin-top: 6px; }
+.remove { padding: 5px 0; background: transparent; color: #674137; border: 0; text-decoration: underline; }
+@media (max-width: 690px) { main { padding-top: 20px; } .board { grid-template-columns: 1fr; } }
